@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3rd Version || Themes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        @media (min-width: 992px) {
+    .navbar .dropdown:hover .dropdown-menu {
+        display: block;
+        margin-top: 0;
+    }
+}
+
+/* Make dropdown look like your existing sidebar list */
+.dropdown-menu .dropdown-item i {
+    margin-right: 8px;
+}
+    </style>
+</head>
+<body class="theme-transco">
+
+    <!-- Navbar -->
+    <!-- <nav class="navbar navbar-expand-lg navbar-bg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">APTRANSCO</a>
+        </div>
+    </nav> -->
+
+    <!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary px-3 navbar-bg">
+  <a class="navbar-brand" href="#">
+    <img src="https://aptransco.gov.in/about/logo-multi-color-1.png" alt="Logo" width="50" height="50" class="bg-light p-1 rounded rounded-2 bg-opacity-75">
+    APTRANSCO
+    
+  </a>
+
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+          data-bs-target="#topNavbar">
+      <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="topNavbar">
+    <ul class="navbar-nav list-group list-group-horizontal">
+
+      <!-- Main Menu Dropdown -->
+      <!-- <li class="nav-item dropdown">
+        <a class="nav-link active dropdown-toggle" href="#" id="mainMenu" role="button" 
+           data-bs-toggle="dropdown">
+          Main Menu
+        </a> -->
+
+        <ul class="dropdown-menu p-0 shadow-lg" aria-labelledby="mainMenu">
+          
+          <!-- Transmission -->
+          <li>
+            <a class="dropdown-item" href="#Transmission">
+              <i class="bi bi-buildings-fill"></i> Transmission
+            </a>
+          </li>
+
+          <!-- Power Systems -->
+          <li>
+            <a class="dropdown-item" href="#list-profile">
+              <i class="bi bi-lightning-charge-fill"></i> Power Systems
+            </a>
+          </li>
+
+          <!-- Commercial -->
+          <li>
+            <a class="dropdown-item" href="#list-messages">
+              <i class="bi bi-cash-stack"></i> Commercial
+            </a>
+          </li>
+
+          <!-- Finance -->
+          <li>
+            <a class="dropdown-item" href="#list-settings">
+              <i class="bi bi-bank2"></i> Finance & Accounting
+            </a>
+          </li>
+
+          <!-- General & Administration -->
+          <li>
+            <a class="dropdown-item" href="#addlsecy-settings">
+              <i class="bi bi-person-lines-fill"></i> General & Administration
+            </a>
+          </li>
+
+          <!-- Telecom -->
+          <li>
+            <a class="dropdown-item" href="#telecom-settings">
+              <i class="bi bi-server"></i> Telecom
+            </a>
+          </li>
+
+          <!-- HR -->
+          <li>
+            <a class="dropdown-item" href="#hrsettings">
+              <i class="bi bi-people-fill"></i> Human Resources
+            </a>
+          </li>
+
+        </ul>
+      </li>
+
+    </ul>
+  </div>
+</nav>
+
+   <!-- Hero Section -->
+    <section class="">
+        <div class="container hero-1 py-5 text-center">
+            <h1>Welcome to APTRANSCO</h1>
+            <p class="lead">Professional solutions for energy transmission and distribution</p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">Reliable Power</h5>
+                            <p class="card-text">Ensuring consistent electricity supply across regions.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">Innovative Technology</h5>
+                            <p class="card-text">Integrating smart grids and modern solutions.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">Sustainable Energy</h5>
+                            <p class="card-text">Promoting renewable sources and energy efficiency.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-3 text-center fixed-bottom">
+        <div class="container">
+            <p class="mb-0">&copy; <span id="currentYear"></span> Transmission Corporation of AP Limited. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Theme Button -->
+    <button id="themeButton" class="theme-btn" type="button" title="theme"></button>
+
+
+
+<!-- Swatch Popup Above the Button -->
+<div id="themePopup" class="theme-popup">
+    <div id="swatchContainer" class="swatch-wrapper"></div>
+</div>
+
+
+  
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

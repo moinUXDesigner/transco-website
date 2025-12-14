@@ -1,0 +1,355 @@
+/* ================================================
+   Theme Color Palettes
+================================================ */
+body.theme-orange {
+    --bs-body-bg: #fff8f0;
+    --bs-body-color: #333;
+    --bs-primary: #ff8c42;
+    --bs-secondary: #ffa64d;
+}
+
+body.theme-blue {
+    --bs-body-bg: #f0f8ff;
+    --bs-body-color: #333;
+    --bs-primary: #0077b6;
+    --bs-secondary: #00b4d8;
+}
+body.theme-yr {
+    --bs-body-bg: #f0f8ff;
+    --bs-body-color: #333;
+    --bs-primary: #0077b6;
+    --bs-secondary: #00b4d8;
+}
+body.theme-purple {
+    --bs-body-bg: #faf0ff;
+    --bs-body-color: #333;
+    --bs-primary: #6a0dad;
+    --bs-secondary: #b57edc;
+}
+body.theme-dark {
+    --bs-body-bg: #121212;
+    --bs-body-color: #eee;
+    --bs-primary: #bb86fc;
+    --bs-secondary: #03dac6;
+}
+body.theme-transco {
+    --bs-body-bg: #fff8f0;
+    --bs-body-color: #404959;
+    --bs-primary: #814F4B;
+    --bs-secondary: #6e413e;
+}
+body.theme-light {
+    --bs-body-bg: #ffffff;
+    --bs-body-color: #222;
+    --bs-primary: #0054a6;      /* Professional Electric Blue */
+    --bs-secondary: #cad5db;    /* Bright Energy Blue */
+    --bs-accent: #ff9f1c;       /* Warm Orange Accent */
+}
+/*======== English Color Themes ===================*/
+body.theme-ice-blue {
+    --bs-body-bg: #f0f4ff;
+    --bs-body-color: #1a1a1a;
+
+    --bs-primary: #0a55c9;   /* top */
+    --bs-secondary: #a7c9ff; /* bottom-left */
+    --bs-accent: #7a7f87;    /* bottom-right */
+}
+body.theme-gray-blue {
+    --bs-body-bg: #f3f4f7;
+    --bs-body-color: #1f1f1f;
+    --bs-primary: #55585e;
+    --bs-secondary: #b6d1ff;
+    --bs-accent: #7c8187;
+}
+body.theme-steel-blue {
+    --bs-body-bg: #f2f6ff;
+    --bs-body-color: #222;
+
+    --bs-primary: #0f3f86;
+    --bs-secondary: #b7ccf8;
+    --bs-accent: #6f7a89;
+}
+body.theme-cool-gray {
+    --bs-body-bg: #f7f9ff;
+    --bs-body-color: #1d1d1d;
+
+    --bs-primary: #3c4b65;
+    --bs-secondary: #d1d9e8;
+    --bs-accent: #7d838b;
+}
+body.theme-misty-aqua {
+    --bs-body-bg: #f2f9fa;
+    --bs-body-color: #1e1e1e;
+
+    --bs-primary: #3a535a;
+    --bs-secondary: #c7d7d8;
+    --bs-accent: #7d8b8d;
+}
+body.theme-teal {
+    --bs-body-bg: #effdfd;
+    --bs-body-color: #111;
+
+    --bs-primary: #006d62;
+    --bs-secondary: #6fe9d4;
+    --bs-accent: #6b8180;
+}
+body.theme-light-mint {
+    --bs-body-bg: #f3fff5;
+    --bs-body-color: #1a1a1a;
+
+    --bs-primary: #0d5017;
+    --bs-secondary: #96e29a;
+    --bs-accent: #7a8d74;
+}
+body.theme-soft-sage {
+    --bs-body-bg: #f5faf5;
+    --bs-body-color: #1a1a1a;
+
+    --bs-primary: #455243;
+    --bs-secondary: #cad7c6;
+    --bs-accent: #879487;
+}
+body.theme-golden-olive {
+    --bs-body-bg: #fffae9;
+    --bs-body-color: #1a1a1a;
+
+    --bs-primary: #695900;
+    --bs-secondary: #f2d875;
+    --bs-accent: #968a53;
+}
+body.theme-orange-brown {
+    --bs-body-bg: #fff7ef;
+    --bs-body-color: #1a1a1a;
+
+    --bs-primary: #6f3600;
+    --bs-secondary: #ffb98a;
+    --bs-accent: #9b7865;
+}
+body.theme-sand-beige {
+    --bs-body-bg: #f8f4f0;
+    --bs-body-color: #1a1a1a;
+
+    --bs-primary: #6a4c3a;
+    --bs-secondary: #e1c7b1;
+    --bs-accent: #8e7c72;
+}
+body.theme-soft-pink {
+    --bs-body-bg: #fff2f5;
+    --bs-body-color: #1a1a1a;
+
+    --bs-primary: #7e1f3d;
+    --bs-secondary: #ffb7cc;
+    --bs-accent: #9c6f7b;
+}
+body.theme-maroon-rose {
+    --bs-body-bg: #fff6f8;
+    --bs-body-color: #1a1a1a;
+
+    --bs-primary: #5d3b3f;
+    --bs-secondary: #dfbfc4;
+    --bs-accent: #a68c8e;
+}
+body.theme-pink-purple {
+    --bs-body-bg: #fff4fc;
+    --bs-body-color: #1a1a1a;
+
+    --bs-primary: #7a286f;
+    --bs-secondary: #ffb3f5;
+    --bs-accent: #947494;
+}
+body.theme-indigo {
+    --bs-body-bg: #f7f4ff;
+    --bs-body-color: #1a1a1a;
+
+    --bs-primary: #4e3c8a;
+    --bs-secondary: #d9ccff;
+    --bs-accent: #8f86a5;
+}
+body.theme-red-clay {
+    --bs-body-bg: #fff4f1;
+    --bs-body-color: #1a1a1a;
+
+    --bs-primary: #a34532;
+    --bs-secondary: #e1a193;
+    --bs-accent: #b5796e;
+}
+
+/*======== English Color Themes End ===================*/
+
+/* Apply theme variables */
+body {
+    background: var(--bs-body-bg);
+    color: var(--bs-body-color);
+    transition: background 0.3s ease, color 0.3s ease;
+}
+.navbar-bg {
+    background-color: var(--bs-primary) !important;
+}
+.navbar-brand {
+    color: var(--bs-body-bg) !important;
+}
+.card {
+    border: 1px solid var(--bs-primary);
+}
+.card-title {
+    color: var(--bs-primary);
+}
+.hero {
+    background: var(--bs-secondary);
+    color: #fff;
+    border-radius: 12px;
+}
+
+/* ================================================
+   Floating Multicolor Button
+================================================ */
+.theme-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 55px;
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #ff8c42, #0077b6, #6a0dad);
+    cursor: pointer;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.25);
+}
+
+/* ================================================
+   Popup Modal – Theme Swatches
+================================================ */
+/* .theme-modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(2px);
+    z-index: 1000;
+}
+.theme-modal-content {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    width:auto;
+}
+
+/*=========================================================================================================*/
+
+/* Floating round theme button */
+.theme-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 55px;
+    height: 55px;
+    background: var(--bs-primary, #0d6efd);
+    border-radius: 50%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.35);
+    cursor: pointer;
+    z-index: 1200;
+}
+
+.theme-popup {
+    position: fixed;
+    bottom: 95px;              /* ABOVE THE BUTTON */
+    right: 25px;
+
+    width: 300px;              /* ✅ fixed width */
+    max-height: 80vh;          /* optional safety */
+    height: auto;
+
+    background: #ffffff;
+    padding: 16px 18px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+
+    opacity: 0;
+    transform: translateY(20px) scale(0.8);
+    pointer-events: none;
+    transition: 
+        opacity 0.25s ease,
+        transform 0.25s ease;
+
+    z-index: 1300;
+    overflow-y: auto;          /* scroll only if needed */
+}
+
+/* visible state */
+.theme-popup.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+}
+
+/* swatch grid */
+.swatch-wrapper {
+    display: grid;                             /* ✅ grid instead of flex */
+    grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
+    gap: 14px;
+    justify-items: center;
+}
+
+/* swatches */
+.swatch {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+    transition: transform 0.2s ease;
+}
+
+.swatch:hover {
+    transform: scale(1.15);
+}
+
+
+
+
+
+/*=========================================================================================================*/
+
+/* Theme swatches */
+
+
+.swatch {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 3px solid #fff;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.3);
+}
+
+/* Default Simple Themes */
+.swatch.theme-orange { background: #ff8c42; }
+.swatch.theme-yr { background: #ff8c42; }
+.swatch.theme-blue { background: #0077b6; }
+.swatch.theme-purple { background: #6a0dad; }
+.swatch.theme-dark { background: #121212; }
+.swatch.theme-transco { background: #814F4B; }
+.swatch.theme-light { background: #0054a6; }
+
+/*========== English Color Palette Themes ==========*/
+.swatch.theme-ice-blue { background: #0a55c9; }
+.swatch.theme-gray-blue { background: #b6d1ff; }
+.swatch.theme-steel-blue { background: #0f3f86; }
+.swatch.theme-cool-gray { background: #3c4b65; }
+.swatch.theme-misty-aqua { background: #3a535a; }
+.swatch.theme-teal { background: #006d62; }
+.swatch.theme-light-mint { background: #0d5017; }
+.swatch.theme-soft-sage { background: #455243; }
+.swatch.theme-golden-olive { background: #695900; }
+.swatch.theme-orange-brown { background: #6f3600; }
+.swatch.theme-sand-beige { background: #6a4c3a; }
+.swatch.theme-soft-pink { background: #7e1f3d; }
+.swatch.theme-maroon-rose { background: #5d3b3f; }
+.swatch.theme-pink-purple { background: #7a286f; }
+.swatch.theme-indigo { background: #4e3c8a; }
+.swatch.theme-red-clay { background: #a34532; }
+
